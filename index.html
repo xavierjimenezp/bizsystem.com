@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="bizsystem.com — A commanding 9-letter .com engineered for ERP orchestration, enterprise integration clouds, and observability control planes. Explore the interactive service topology and failover simulator below.">
+    <meta name="theme-color" content="#07111d">
+    <title>bizsystem.com — Enterprise Architecture &amp; Systems Topology Console</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;500;600;700&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400&amp;family=Montserrat:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/css/styles.css?v=220e6e96">
+    <link rel="stylesheet" href="static/css/site.css?v=cf83f6c9">
+  </head>
+  <body class="bs-body">
+    <header class="bs-header">
+      <div class="bs-header-inner">
+        <div class="bs-header-left">
+          <a class="bs-brand" href="./" aria-label="bizsystem.com home">
+            <span class="bs-brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <circle cx="8" cy="16" r="3" stroke="currentColor" stroke-width="2"/>
+                <circle cx="24" cy="8" r="3" stroke="currentColor" stroke-width="2"/>
+                <circle cx="24" cy="24" r="3" stroke="currentColor" stroke-width="2"/>
+                <path d="M10.8 14.6 21.2 9.4M10.8 17.4 21.2 22.6" stroke="currentColor" stroke-width="1.8"/>
+              </svg>
+            </span>
+            <span class="bs-brand-name">bizsystem<em>.com</em></span>
+          </a>
+          <div class="bs-beacon" id="header-status-beacon" aria-live="polite">
+            <span class="bs-pulse-dot"></span>
+            <span id="header-status-text">ALL 6 NODES NOMINAL</span>
+          </div>
+        </div>
+
+        <button class="bs-menu-toggle" type="button" aria-expanded="false" aria-controls="bs-nav">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+
+        <nav class="bs-nav" id="bs-nav" aria-label="Main navigation">
+          <div class="bs-nav-links">
+            <a href="#demo">Topology</a>
+            <a href="#telemetry">Telemetry</a>
+            <a href="#architecture">Architecture</a>
+            <a href="#acquire">Acquire</a>
+            <a href="domains/">Directory ↗</a>
+          </div>
+          <a class="bs-nav-btn" href="mailto:hello@bizdeal.com?subject=bizsystem.com%20acquisition%20inquiry">Acquire Domain</a>
+        </nav>
+      </div>
+    </header>
+
+    
+<main class="bs-main">
+  <!-- Bento-Grid Hero -->
+  <section class="bs-hero" id="top">
+    <div class="bs-container bs-hero-bento">
+      <div class="bs-hero-primary">
+        <div class="bs-tag-row">
+          <span class="bs-sale-tag"><span class="bs-sale-dot" aria-hidden="true"></span>PREMIUM .COM DOMAIN FOR SALE · ENTERPRISE SYSTEMS</span>
+        </div>
+        <h1>
+          <span class="hero-domain">bizsystem<span>.com</span></span><br>
+          <em>is for sale.</em>
+        </h1>
+        <p class="bs-hero-sub">A commanding 9-letter .com engineered for ERP orchestration, enterprise integration clouds, and observability control planes. Explore the interactive service topology and failover simulator below.</p>
+        <div class="bs-hero-actions">
+          <a class="bs-btn bs-btn--mint" href="mailto:hello@bizdeal.com?subject=bizsystem.com%20acquisition%20inquiry">Buy / Make an Offer <span aria-hidden="true">↗</span></a>
+          <a class="bs-btn bs-btn--glass" href="#demo">Explore the demo <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="bs-hero-direct">
+          Direct inquiry: <a href="mailto:hello@bizdeal.com?subject=bizsystem.com%20acquisition%20inquiry">hello@bizdeal.com</a>
+          <span aria-hidden="true">·</span>
+          <a href="tel:+15550142026">+1 555 014 2026</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://xavierjimenezp.github.io/bizdeal.com/">Part of bizdeal.com ↗</a>
+        </p>
+      </div>
+
+      <!-- 4-Tile Live Telemetry Bento -->
+      <div class="bs-telemetry-bento" aria-live="polite">
+        <article class="bs-bento-tile">
+          <span class="bs-tile-label">MESH AVAILABILITY</span>
+          <strong id="bento-uptime" class="bs-val-mint">99.98%</strong>
+          <small id="bento-uptime-sub">Rolling 30-day synthetic SLA</small>
+        </article>
+        <article class="bs-bento-tile">
+          <span class="bs-tile-label">HEALTHY NODES</span>
+          <strong id="bento-nodes">06 / 06</strong>
+          <small id="bento-nodes-sub">Zero active cascades</small>
+        </article>
+        <article class="bs-bento-tile">
+          <span class="bs-tile-label">P99 BUS LATENCY</span>
+          <strong id="bento-latency">28 ms</strong>
+          <small id="bento-latency-sub">Cross-service median nominal</small>
+        </article>
+        <article class="bs-bento-tile bs-bento-tile--accent">
+          <span class="bs-tile-label">FAILOVER GUARD</span>
+          <strong id="bento-mode">AUTO-REROUTE</strong>
+          <small id="bento-mode-sub">Click any node below to inject fault</small>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Centerpiece Interactive Service Topology & Failover Impact Simulator -->
+  <section class="bs-section" id="demo" aria-labelledby="topology-heading">
+    <div class="bs-container">
+      <div class="bs-section-head">
+        <div>
+          <span class="bs-kicker">INTERACTIVE TOPOLOGY CONSOLE</span>
+          <h2 id="topology-heading">Service Topology &amp; Failover Impact Simulator</h2>
+        </div>
+        <p class="bs-section-sub">Select any of the 6 core business services to inspect dependencies and SLA metrics, or inject a simulated degradation to watch downstream cascade impact and runbooks.</p>
+      </div>
+
+      <div class="bs-console" id="topology-simulator">
+        <div class="bs-console-toolbar">
+          <div class="bs-legend">
+            <span><i class="bs-dot bs-dot--mint"></i> Healthy</span>
+            <span><i class="bs-dot bs-dot--amber"></i> Downstream Degraded</span>
+            <span><i class="bs-dot bs-dot--rose"></i> Fault Injected</span>
+          </div>
+          <div class="bs-toolbar-right">
+            <span class="bs-cascade-summary" id="cascade-summary">Mesh Status: 6 Healthy · 0 Degraded</span>
+            <button type="button" class="bs-btn bs-btn--sm bs-btn--glass" id="restore-mesh-btn">Restore Healthy State</button>
+          </div>
+        </div>
+
+        <div class="bs-console-body">
+          <!-- Visual 6-Node Service Dependency Grid -->
+          <div class="bs-topology-panel">
+            <div class="bs-tier-labels">
+              <span>TIER 0 · CONTROL PLANE</span>
+              <span>TIER 1 · CORE TRANSACTIONAL</span>
+              <span>TIER 2 · DOWNSTREAM EDGE</span>
+            </div>
+
+            <div class="bs-node-grid" id="topology-grid" role="list">
+              <!-- Rendered & updated dynamically by static/js/app.js -->
+            </div>
+
+            <div class="bs-flow-caption">
+              <span>Directed Dependency Paths:</span>
+              <code>Identity Gateway → ERP Ledger / Order Bus / Billing Engine → Inventory Sync → Webhook Dispatcher</code>
+            </div>
+          </div>
+
+          <!-- Node Inspector & Automated Remediation Runbook -->
+          <aside class="bs-inspector" id="node-inspector" aria-live="polite">
+            <div class="bs-inspector-head">
+              <div>
+                <span class="bs-inspector-eyebrow" id="insp-tier">TIER 0 · CONTROL PLANE</span>
+                <h3 id="insp-name">Identity Gateway</h3>
+              </div>
+              <span class="bs-state-badge bs-state-badge--healthy" id="insp-status">HEALTHY</span>
+            </div>
+
+            <p class="bs-inspector-desc" id="insp-desc">
+              Central OAuth2 &amp; mutual-TLS token authority authenticating service-to-service traffic across the business mesh.
+            </p>
+
+            <div class="bs-inspector-metrics">
+              <div>
+                <span>LIVE LATENCY</span>
+                <strong id="insp-latency">14 ms</strong>
+              </div>
+              <div>
+                <span>30D UPTIME SLA</span>
+                <strong id="insp-sla">99.99%</strong>
+              </div>
+              <div>
+                <span>ERROR RATE</span>
+                <strong id="insp-errors">0.01%</strong>
+              </div>
+            </div>
+
+            <div class="bs-dep-block">
+              <div>
+                <span class="bs-dep-label">UPSTREAM DEPENDENCIES</span>
+                <div class="bs-dep-chips" id="insp-upstream"></div>
+              </div>
+              <div>
+                <span class="bs-dep-label">DOWNSTREAM BLAST RADIUS</span>
+                <div class="bs-dep-chips" id="insp-downstream"></div>
+              </div>
+            </div>
+
+            <div class="bs-inspector-actions">
+              <button type="button" class="bs-btn bs-btn--rose bs-btn--full" id="toggle-fault-btn">Simulate Degradation</button>
+            </div>
+
+            <div class="bs-runbook" id="runbook-box">
+              <div class="bs-runbook-head">
+                <span id="runbook-title">STANDBY RESILIENCE PLAYBOOK</span>
+                <span id="runbook-code">RB-00</span>
+              </div>
+              <ol id="runbook-steps"></ol>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Simulated Telemetry & Incident Lookup (/api/demo & /search) -->
+      <div class="bs-telemetry-panel" id="telemetry">
+        <div class="bs-telemetry-top">
+          <div>
+            <span class="bs-kicker">DETERMINISTIC TELEMETRY INDEX</span>
+            <h3>Query Simulated Systems, Health Probes &amp; Incident Logs</h3>
+          </div>
+          <span class="bs-domain-chip">bizsystem.com</span>
+        </div>
+
+        
+        <div class="bs-tabs" role="group" aria-label="Choose a telemetry view">
+          
+          <button class="bs-tab active" type="button" data-search-type="systems" aria-pressed="true">Core Services</button>
+          
+          <button class="bs-tab" type="button" data-search-type="health" aria-pressed="false">Health Probes</button>
+          
+          <button class="bs-tab" type="button" data-search-type="incidents" aria-pressed="false">Incident Log</button>
+          
+        </div>
+
+        <form class="bs-search-form" id="demo-search" action="#demo" method="get" data-api-url="/api/search">
+          <input type="hidden" name="type" id="search-type" value="systems">
+          <div class="bs-search-field">
+            <label for="search-query">Search simulated service, probe metric, or incident code</label>
+            <input id="search-query" name="query" type="text" value="" placeholder="e.g. Billing, Order Bus, or Webhook" autocomplete="off">
+          </div>
+          <button class="bs-btn bs-btn--mint" type="submit">Run probe ↗</button>
+        </form>
+
+        <p class="bs-note">Simulated architecture topology only · no production cluster, APM agent, or cloud account is connected</p>
+
+        <div class="bs-results" id="search-results" aria-live="polite" hidden>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horizontal Architecture Benefits -->
+  <section class="bs-section bs-arch-section" id="architecture" aria-labelledby="arch-heading">
+    <div class="bs-container">
+      <div class="bs-section-head">
+        <div>
+          <span class="bs-kicker">ENTERPRISE BRAND ARCHITECTURE</span>
+          <h2 id="arch-heading">Built to anchor category-leading B2B infrastructure brands</h2>
+        </div>
+        <p class="bs-section-sub">Engineered for technical credibility with enterprise architects, CIOs, and DevOps leaders.</p>
+      </div>
+
+      <div class="bs-arch-grid">
+        
+        <article class="bs-arch-card">
+          <span class="bs-arch-index">01</span>
+          <h3>Enterprise iPaaS &amp; Integration Fabrics</h3>
+          <p>An unmistakable exact-match .com for platforms connecting ERPs, CRMs, billing engines, and warehouse APIs under one control plane.</p>
+        </article>
+        
+        <article class="bs-arch-card">
+          <span class="bs-arch-index">02</span>
+          <h3>Modular ERP &amp; Operating Systems</h3>
+          <p>Conveys full-stack operational backbone credibility for modern mid-market and enterprise business operating suites.</p>
+        </article>
+        
+        <article class="bs-arch-card">
+          <span class="bs-arch-index">03</span>
+          <h3>AIOps, Observability &amp; Resilience Vendors</h3>
+          <p>Immediately signals architectural mastery to CTOs, VPs of Engineering, and enterprise reliability buyers.</p>
+        </article>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Dark-Luxe Domain For Sale Banner -->
+  <section class="bs-section bs-acquire-section" id="acquire" aria-labelledby="acquire-heading">
+    <div class="bs-container">
+      <div class="bs-acquire-banner">
+        <div class="bs-acquire-copy">
+          <span class="bs-sale-tag">DOMAIN FOR SALE · DIRECT ACQUISITION</span>
+          <h2 id="acquire-heading">Own <span>bizsystem.com</span> for your systems platform.</h2>
+          <p>Nine clean characters built for ERP fabrics, enterprise integration clouds, and mission-critical operational software. Available directly from the owner via escrow.</p>
+        </div>
+        <div class="bs-acquire-actions">
+          <a class="bs-btn bs-btn--mint bs-btn--full" href="mailto:hello@bizdeal.com?subject=bizsystem.com%20acquisition%20inquiry">Email hello@bizdeal.com ↗</a>
+          <a class="bs-btn bs-btn--glass bs-btn--full" href="tel:+15550142026">Call +1 555 014 2026</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Directory Strip -->
+  <section class="bs-section bs-portfolio-section" aria-labelledby="portfolio-heading">
+    <div class="bs-container">
+      <div class="bs-section-head">
+        <div>
+          <span class="bs-kicker">PORTFOLIO ECOSYSTEM</span>
+          <h2 id="portfolio-heading">Connected showcases across bizdeal.com</h2>
+        </div>
+        <div class="bs-portfolio-links">
+          <a class="bs-btn bs-btn--mint bs-btn--sm" href="https://xavierjimenezp.github.io/bizdeal.com/">Visit bizdeal.com Hub ↗</a>
+          <a class="bs-btn bs-btn--glass bs-btn--sm" href="domains/">All 20 Domains →</a>
+        </div>
+      </div>
+
+      <div class="bs-strip-grid">
+        
+        
+        <article class="bs-strip-card bs-strip-card--hub">
+          <div class="bs-strip-meta">
+            <span>01</span>
+            <span>portfolio-hub</span>
+          </div>
+          <h3><a href="https://xavierjimenezp.github.io/bizdeal.com/">bizdeal.com</a></h3>
+          <p>Central domain portfolio storefront with the Woodland Sprout Merchant mascot, cluster filtering, and bundle shortlist builder.</p>
+        </article>
+        
+        
+        
+        
+        
+        
+        
+        <article class="bs-strip-card">
+          <div class="bs-strip-meta">
+            <span>04</span>
+            <span>commerce</span>
+          </div>
+          <h3><a href="https://xavierjimenezp.github.io/bizstock.com/">bizstock.com</a></h3>
+          <p>Retail inventory console with live SKU filtering, stock adjustment controls, and reorder PO drafting.</p>
+        </article>
+        
+        
+        
+        <article class="bs-strip-card">
+          <div class="bs-strip-meta">
+            <span>05</span>
+            <span>commerce</span>
+          </div>
+          <h3><a href="https://xavierjimenezp.github.io/bizorders.com/">bizorders.com</a></h3>
+          <p>Order-pipeline kanban workbench with stage progression, channel filtering, and shipment event timeline.</p>
+        </article>
+        
+        
+        
+        <article class="bs-strip-card">
+          <div class="bs-strip-meta">
+            <span>06</span>
+            <span>commerce</span>
+          </div>
+          <h3><a href="https://xavierjimenezp.github.io/bizcustomer.com/">bizcustomer.com</a></h3>
+          <p>B2B account health CRM with master-detail timelines, renewal tracking, and live follow-up note logging.</p>
+        </article>
+        
+        
+        
+        <article class="bs-strip-card">
+          <div class="bs-strip-meta">
+            <span>07</span>
+            <span>commerce</span>
+          </div>
+          <h3><a href="https://xavierjimenezp.github.io/bizcredit.com/">bizcredit.com</a></h3>
+          <p>B2B trade credit and net-terms financing calculator with live credit-limit and early-pay modeling.</p>
+        </article>
+        
+        
+        
+        <article class="bs-strip-card">
+          <div class="bs-strip-meta">
+            <span>08</span>
+            <span>administration</span>
+          </div>
+          <h3><a href="https://xavierjimenezp.github.io/eadmin.com/">eadmin.com</a></h3>
+          <p>Swiss minimalist executive administration desk with live department approval triage and task intake.</p>
+        </article>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+      </div>
+    </div>
+  </section>
+</main>
+
+
+    <footer class="bs-footer">
+      <div class="bs-container bs-footer-grid">
+        <div>
+          <a class="bs-brand" href="./">
+            <span class="bs-brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <circle cx="8" cy="16" r="3" stroke="currentColor" stroke-width="2"/>
+                <circle cx="24" cy="8" r="3" stroke="currentColor" stroke-width="2"/>
+                <circle cx="24" cy="24" r="3" stroke="currentColor" stroke-width="2"/>
+                <path d="M10.8 14.6 21.2 9.4M10.8 17.4 21.2 22.6" stroke="currentColor" stroke-width="1.8"/>
+              </svg>
+            </span>
+            <span class="bs-brand-name">bizsystem<em>.com</em></span>
+          </a>
+          <p class="bs-footer-copy">Premium enterprise architecture &amp; systems .com domain for sale.</p>
+        </div>
+
+        <div>
+          <h3>Portfolio Links</h3>
+          <ul class="bs-footer-links">
+            <li><a href="https://xavierjimenezp.github.io/bizdeal.com/">bizdeal.com — Central Portfolio Hub ↗</a></li>
+            <li><a href="domains/">Complete 20-Domain Directory</a></li>
+            <li><a href="https://xavierjimenezp.github.io/eadmin.com/">eadmin.com</a></li>
+            <li><a href="https://xavierjimenezp.github.io/bizscreen.com/">bizscreen.com</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Domain Acquisition</h3>
+          <a class="bs-footer-contact" href="mailto:hello@bizdeal.com?subject=bizsystem.com%20acquisition%20inquiry">hello@bizdeal.com</a>
+          <a class="bs-footer-contact" href="tel:+15550142026">+1 555 014 2026</a>
+          <span class="bs-footer-meta">Escrow-backed institutional domain transfer</span>
+        </div>
+      </div>
+
+      <div class="bs-footer-bottom">
+        <div class="bs-container bs-footer-bottom-inner">
+          <span>© 2026 bizsystem.com · Simulated systems topology showcase</span>
+          <a href="https://xavierjimenezp.github.io/bizdeal.com/">Visit bizdeal.com ↗</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="bs-toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="static/js/static-demo-shim.js?v=29bcf5c1"></script>
+    <script src="static/js/app.js?v=b23c6559"></script>
+    
+  </body>
+</html>
